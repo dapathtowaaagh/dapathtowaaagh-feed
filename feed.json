@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T13:54:37.407Z",
+ "generatedAt": "2026-12-24T22:56:24.828Z",
  "windowDays": 14,
  "sources": [
   {
@@ -13,7 +13,7 @@
    "name": "Miniscape",
    "type": "youtube",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiuq6TBnNhRitGWAtIE8rHQ"
   },
   {
@@ -27,7 +27,7 @@
    "name": "WAAAGH Tactics",
    "type": "youtube",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC80VX21hQz_R1CwnUzLicxw"
   },
   {
@@ -110,6 +110,60 @@
  ],
  "items": [
   {
+   "source": "Chapter Master Valrak",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
+   "title": "ASTARTES 2 Episode 2 BREAKDOWN and EXPLAINED!",
+   "url": "https://www.youtube.com/watch?v=QYbYuQZ_pyk",
+   "published": "2026-12-24T22:11:06.000Z",
+   "thumb": "https://i2.ytimg.com/vi/QYbYuQZ_pyk/hqdefault.jpg"
+  },
+  {
+   "source": "Auspex Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
+   "title": "Astartes 2 Ends – What Happened? What Does it Tease?",
+   "url": "https://www.youtube.com/watch?v=S8_TLDxbedQ",
+   "published": "2026-12-24T22:00:22.000Z",
+   "thumb": "https://i4.ytimg.com/vi/S8_TLDxbedQ/hqdefault.jpg"
+  },
+  {
+   "source": "Miniscape",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCiuq6TBnNhRitGWAtIE8rHQ",
+   "title": "Eldar Massive Firepower Fire Prism | Warhammer 40k 2nd edition",
+   "url": "https://www.youtube.com/watch?v=lAE66gmN73w",
+   "published": "2026-12-24T20:05:43.000Z",
+   "thumb": "https://i1.ytimg.com/vi/lAE66gmN73w/hqdefault.jpg"
+  },
+  {
+   "source": "Chapter Master Valrak",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
+   "title": "ASTARTES 2 Stream LISTEN ALONG Party! (FINAL EPISODE)",
+   "url": "https://www.youtube.com/watch?v=KBkSN7gUJ28",
+   "published": "2026-12-24T19:18:44.000Z",
+   "thumb": "https://i4.ytimg.com/vi/KBkSN7gUJ28/hqdefault.jpg"
+  },
+  {
+   "source": "Hammer the Backlog",
+   "type": "blog",
+   "sourceUrl": "https://hammerthebacklog.com/",
+   "title": "Quarter 3 Week 2 Update: About A Little Guy That Lives In A Blue World",
+   "url": "https://hammerthebacklog.com/2026/12/24/quarter-3-week-2-update-about-a-little-guy-that-lives-in-a-blue-world/",
+   "published": "2026-12-24T17:42:13.000Z",
+   "thumb": "https://hammerthebacklog.com/wp-content/uploads/2026/12/20261224_172836.jpg"
+  },
+  {
+   "source": "Arbitor Ian",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCHOFy9rDa1Zsvb39hYBBVpA",
+   "title": "The MUPPET HORUS HERESY! Who plays who? | Warhammer 40k",
+   "url": "https://www.youtube.com/watch?v=NfHg7DwUnQU",
+   "published": "2026-12-24T14:00:05.000Z",
+   "thumb": "https://i3.ytimg.com/vi/NfHg7DwUnQU/hqdefault.jpg"
+  },
+  {
    "source": "Auspex Tactics",
    "type": "youtube",
    "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
@@ -117,15 +171,6 @@
    "url": "https://www.youtube.com/watch?v=4eXA3PEToHI",
    "published": "2026-12-24T02:30:38.000Z",
    "thumb": "https://i1.ytimg.com/vi/4eXA3PEToHI/hqdefault.jpg"
-  },
-  {
-   "source": "Chapter Master Valrak",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
-   "title": "ASTARTES 2 Stream WATCH ALONG Party! (FINAL EPISODE)",
-   "url": "https://www.youtube.com/watch?v=KBkSN7gUJ28",
-   "published": "2026-12-24T00:19:25.000Z",
-   "thumb": "https://i4.ytimg.com/vi/KBkSN7gUJ28/hqdefault.jpg"
   },
   {
    "source": "Chapter Master Valrak",
@@ -299,15 +344,6 @@
    "thumb": "https://i3.ytimg.com/vi/FE2zxGSXWlg/hqdefault.jpg"
   },
   {
-   "source": "Auspex Tactics",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
-   "title": "Strengths and Weaknesses for EVERY Codex Space Marines Unit - Generic Marine Datasheets in 40K 11th",
-   "url": "https://www.youtube.com/watch?v=3hTNg8aMZCs",
-   "published": "2026-12-18T21:25:33.000Z",
-   "thumb": "https://i4.ytimg.com/vi/3hTNg8aMZCs/hqdefault.jpg"
-  },
-  {
    "source": "Chapter Master Valrak",
    "type": "youtube",
    "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
@@ -425,15 +461,6 @@
    "thumb": "https://i2.ytimg.com/vi/UyhfHFTr5ms/hqdefault.jpg"
   },
   {
-   "source": "Chapter Master Valrak",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
-   "title": "Massive 40K LORE Change Incoming? Realm of Silence SPOILERS! BE WARNED!",
-   "url": "https://www.youtube.com/watch?v=H5RMgf_QpLQ",
-   "published": "2026-12-15T09:24:48.000Z",
-   "thumb": "https://i1.ytimg.com/vi/H5RMgf_QpLQ/hqdefault.jpg"
-  },
-  {
    "source": "Da Red Wunz Go Fasta",
    "type": "youtube",
    "sourceUrl": "https://www.youtube.com/channel/UCY1lZ_4Q8FOEq5APVr4KbtA",
@@ -513,33 +540,6 @@
    "url": "https://convertordie.wordpress.com/2026/12/11/turnip-surprise/",
    "published": "2026-12-11T12:03:21.000Z",
    "thumb": "https://convertordie.wordpress.com/wp-content/uploads/2026/11/turnip-28-soldier-wudugast-1.jpg"
-  },
-  {
-   "source": "Hammer the Backlog",
-   "type": "blog",
-   "sourceUrl": "https://hammerthebacklog.com/",
-   "title": "Quarter 2 Week 13 Update: It’s All Over Bar the Vomiting",
-   "url": "https://hammerthebacklog.com/2026/12/10/quarter-2-week-13-update-its-all-over-bat-the-vomiting/",
-   "published": "2026-12-10T20:25:47.000Z",
-   "thumb": "https://hammerthebacklog.com/wp-content/uploads/2026/12/20261210_1635141.jpg"
-  },
-  {
-   "source": "Arbitor Ian",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UCHOFy9rDa1Zsvb39hYBBVpA",
-   "title": "What is WARHAMMER's Target Market?",
-   "url": "https://www.youtube.com/watch?v=jUiFtl7lswQ",
-   "published": "2026-12-10T15:22:05.000Z",
-   "thumb": "https://i3.ytimg.com/vi/jUiFtl7lswQ/hqdefault.jpg"
-  },
-  {
-   "source": "WAAAGH Tactics",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UC80VX21hQz_R1CwnUzLicxw",
-   "title": "Orks Might Be the Real Winners",
-   "url": "https://www.youtube.com/watch?v=dLBQVBQGO2o",
-   "published": "2026-12-10T15:05:45.000Z",
-   "thumb": "https://i1.ytimg.com/vi/dLBQVBQGO2o/hqdefault.jpg"
   }
  ]
 }
