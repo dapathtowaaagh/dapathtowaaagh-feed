@@ -1,55 +1,69 @@
 {
- "generatedAt": "2026-12-24T06:06:14.086Z",
+ "generatedAt": "2026-12-24T10:55:22.860Z",
  "windowDays": 14,
  "sources": [
   {
-   "name": "Happy Krumping",
+   "name": "Da Red Wunz Go Fasta",
    "type": "youtube",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 2,
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY1lZ_4Q8FOEq5APVr4KbtA"
   },
   {
-   "name": "40k Dirtbags",
+   "name": "Miniscape",
    "type": "youtube",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 1,
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiuq6TBnNhRitGWAtIE8rHQ"
   },
   {
-   "name": "Auspex Tactics",
+   "name": "Ork Mischief",
    "type": "youtube",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
-  },
-  {
-   "name": "Tactical Tortoise",
-   "type": "youtube",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 1,
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7PamnPqYB-uKx393YVmI-Q"
   },
   {
    "name": "WAAAGH Tactics",
    "type": "youtube",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 3,
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC80VX21hQz_R1CwnUzLicxw"
+  },
+  {
+   "name": "Auspex Tactics",
+   "type": "youtube",
+   "ok": true,
+   "count": 8,
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6Gco9PWxmJmJ5CqfbChuiQ"
+  },
+  {
+   "name": "Happy Krumping",
+   "type": "youtube",
+   "ok": true,
+   "count": 4,
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzA0rZ_XEfQost7H2nB2XaQ"
+  },
+  {
+   "name": "40k Dirtbags",
+   "type": "youtube",
+   "ok": true,
+   "count": 6,
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRHIQuId6E4zTSxrhFKJBiw"
   },
   {
    "name": "Leutin09",
    "type": "youtube",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8RfCCzWsMgNspTI-GTFenQ"
   },
   {
    "name": "Arbitor Ian",
    "type": "youtube",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 2,
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHOFy9rDa1Zsvb39hYBBVpA"
   },
   {
    "name": "Chapter Master Valrak",
@@ -57,6 +71,20 @@
    "ok": true,
    "count": 8,
    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrCHY6wVw5D7hMsM-LPBr1w"
+  },
+  {
+   "name": "Tactical Tortoise",
+   "type": "youtube",
+   "ok": true,
+   "count": 7,
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbxedkkUdwfJOO7a8d9d63w"
+  },
+  {
+   "name": "Cadian Shock",
+   "type": "blog",
+   "ok": true,
+   "count": 0,
+   "feed": "https://cadianshock.com/feed/"
   },
   {
    "name": "Imperial Rebel Ork",
@@ -78,23 +106,18 @@
    "ok": true,
    "count": 2,
    "feed": "https://hammerthebacklog.com/feed/"
-  },
-  {
-   "name": "Cadian Shock",
-   "type": "blog",
-   "ok": true,
-   "count": 0,
-   "feed": "https://cadianshock.com/feed/"
-  },
-  {
-   "name": "Da Red Wunz Go Fasta",
-   "type": "youtube",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
   }
  ],
  "items": [
+  {
+   "source": "Auspex Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
+   "title": "40K News Round Up - Reveals, Teasers, Releases and Christmas Possibilities...",
+   "url": "https://www.youtube.com/watch?v=4eXA3PEToHI",
+   "published": "2026-12-24T02:30:38.000Z",
+   "thumb": "https://i1.ytimg.com/vi/4eXA3PEToHI/hqdefault.jpg"
+  },
   {
    "source": "Chapter Master Valrak",
    "type": "youtube",
@@ -114,6 +137,24 @@
    "thumb": "https://i2.ytimg.com/vi/UHFgzGRrJ4M/hqdefault.jpg"
   },
   {
+   "source": "Happy Krumping",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCzA0rZ_XEfQost7H2nB2XaQ",
+   "title": "You're Allowed to LOVE Warhammer 40K. Decrease your anxiety about your favorite hobby.",
+   "url": "https://www.youtube.com/watch?v=4uuOboDtPDg",
+   "published": "2026-12-23T12:59:20.000Z",
+   "thumb": "https://i1.ytimg.com/vi/4uuOboDtPDg/hqdefault.jpg"
+  },
+  {
+   "source": "Auspex Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
+   "title": "So I Bought GW's 'Blind Buy' Deal... What Happened?",
+   "url": "https://www.youtube.com/watch?v=pfTB5qR1Gwg",
+   "published": "2026-12-23T06:00:03.000Z",
+   "thumb": "https://i1.ytimg.com/vi/pfTB5qR1Gwg/hqdefault.jpg"
+  },
+  {
    "source": "Chapter Master Valrak",
    "type": "youtube",
    "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
@@ -123,6 +164,24 @@
    "thumb": "https://i2.ytimg.com/vi/-2hgD_qxX9I/hqdefault.jpg"
   },
   {
+   "source": "Da Red Wunz Go Fasta",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCY1lZ_4Q8FOEq5APVr4KbtA",
+   "title": "Monday Night WAAAGH! Kill Team Armageddon Unboxing!!! New Ork Nobs, LotD Beakies, and TERRAIN!!",
+   "url": "https://www.youtube.com/watch?v=NcX02w5Z1KE",
+   "published": "2026-12-22T19:52:04.000Z",
+   "thumb": "https://i3.ytimg.com/vi/NcX02w5Z1KE/hqdefault.jpg"
+  },
+  {
+   "source": "Auspex Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
+   "title": "Which Army to Play in Warhammer 40K 11th Edition? Every Faction Reviewed!",
+   "url": "https://www.youtube.com/watch?v=jZduJ9mDGQE",
+   "published": "2026-12-22T13:50:12.000Z",
+   "thumb": "https://i3.ytimg.com/vi/jZduJ9mDGQE/hqdefault.jpg"
+  },
+  {
    "source": "Convert or Die",
    "type": "blog",
    "sourceUrl": "https://convertordie.wordpress.com/",
@@ -130,6 +189,96 @@
    "url": "https://convertordie.wordpress.com/2026/12/22/the-angry-young-men-part-2/",
    "published": "2026-12-22T08:38:00.000Z",
    "thumb": "https://convertordie.wordpress.com/wp-content/uploads/2026/12/khorne-blood-bowl-wudugast-5.jpg"
+  },
+  {
+   "source": "40k Dirtbags",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCRHIQuId6E4zTSxrhFKJBiw",
+   "title": "Orks vs Space Wolves Perfect 500/500 GT Game 5 | Competitive | Warhammer 40k #40k",
+   "url": "https://www.youtube.com/watch?v=woFVnTLsD-Y",
+   "published": "2026-12-21T15:00:14.000Z",
+   "thumb": "https://i4.ytimg.com/vi/woFVnTLsD-Y/hqdefault.jpg"
+  },
+  {
+   "source": "Happy Krumping",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCzA0rZ_XEfQost7H2nB2XaQ",
+   "title": "The BEST Space marines (Blood Angels) Units for a Turn 1 Alpha Strike. Warhammer 40k",
+   "url": "https://www.youtube.com/watch?v=8xU6PAo26w4",
+   "published": "2026-12-21T13:42:02.000Z",
+   "thumb": "https://i1.ytimg.com/vi/8xU6PAo26w4/hqdefault.jpg"
+  },
+  {
+   "source": "Tactical Tortoise",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCbxedkkUdwfJOO7a8d9d63w",
+   "title": "Ork HORDES Storm 40k GTs! | The BEST Armies in Warhammer 40k 12.20.26 Ed",
+   "url": "https://www.youtube.com/watch?v=4_3o8fin2y0",
+   "published": "2026-12-21T08:00:30.000Z",
+   "thumb": "https://i1.ytimg.com/vi/4_3o8fin2y0/hqdefault.jpg"
+  },
+  {
+   "source": "Auspex Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
+   "title": "Every Warhammer 40K Army Ranked by the Numbers... What's Winning So Far?",
+   "url": "https://www.youtube.com/watch?v=iZXLWefw4N8",
+   "published": "2026-12-21T07:00:08.000Z",
+   "thumb": "https://i2.ytimg.com/vi/iZXLWefw4N8/hqdefault.jpg"
+  },
+  {
+   "source": "Auspex Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
+   "title": "Ten STRONG Necron Army Lists - What's Winning for Necrons Right Now?",
+   "url": "https://www.youtube.com/watch?v=_AByCc9_qFc",
+   "published": "2026-12-20T19:00:10.000Z",
+   "thumb": "https://i4.ytimg.com/vi/_AByCc9_qFc/hqdefault.jpg"
+  },
+  {
+   "source": "Ork Mischief",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC7PamnPqYB-uKx393YVmI-Q",
+   "title": "Grot Squighog Boyz- Kitbashed For Da Revolushun! - (Warhammer 40k Orks Snakebites kitbash)",
+   "url": "https://www.youtube.com/watch?v=vsM7y9j5YhU",
+   "published": "2026-12-20T14:30:23.000Z",
+   "thumb": "https://i3.ytimg.com/vi/vsM7y9j5YhU/hqdefault.jpg"
+  },
+  {
+   "source": "Auspex Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
+   "title": "WORST and BEST Miniatures of 2026 - 40K Miniatures Ranked by Your Vote!",
+   "url": "https://www.youtube.com/watch?v=1ZDR_WdtXFA",
+   "published": "2026-12-20T04:00:37.000Z",
+   "thumb": "https://i2.ytimg.com/vi/1ZDR_WdtXFA/hqdefault.jpg"
+  },
+  {
+   "source": "WAAAGH Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC80VX21hQz_R1CwnUzLicxw",
+   "title": "Why War Horde Is the Perfect Ork Detachment",
+   "url": "https://www.youtube.com/watch?v=684qScrP8R4",
+   "published": "2026-12-19T17:41:30.000Z",
+   "thumb": "https://i3.ytimg.com/vi/684qScrP8R4/hqdefault.jpg"
+  },
+  {
+   "source": "40k Dirtbags",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCRHIQuId6E4zTSxrhFKJBiw",
+   "title": "Orks vs Emperor's Children Perfect 500/500 GT Game 4 | Competitive | Warhammer 40k #40k",
+   "url": "https://www.youtube.com/watch?v=ef8AxwL2gCk",
+   "published": "2026-12-19T15:00:04.000Z",
+   "thumb": "https://i2.ytimg.com/vi/ef8AxwL2gCk/hqdefault.jpg"
+  },
+  {
+   "source": "Auspex Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
+   "title": "Astartes 2 Released - What Happened?",
+   "url": "https://www.youtube.com/watch?v=WQ6Sq4BcsWM",
+   "published": "2026-12-19T09:00:38.000Z",
+   "thumb": "https://i4.ytimg.com/vi/WQ6Sq4BcsWM/hqdefault.jpg"
   },
   {
    "source": "Convert or Die",
@@ -150,6 +299,15 @@
    "thumb": "https://i3.ytimg.com/vi/FE2zxGSXWlg/hqdefault.jpg"
   },
   {
+   "source": "Auspex Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
+   "title": "Strengths and Weaknesses for EVERY Codex Space Marines Unit - Generic Marine Datasheets in 40K 11th",
+   "url": "https://www.youtube.com/watch?v=3hTNg8aMZCs",
+   "published": "2026-12-18T21:25:33.000Z",
+   "thumb": "https://i4.ytimg.com/vi/3hTNg8aMZCs/hqdefault.jpg"
+  },
+  {
    "source": "Chapter Master Valrak",
    "type": "youtube",
    "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
@@ -168,6 +326,24 @@
    "thumb": "https://i4.ytimg.com/vi/wHRNH_aYgZU/hqdefault.jpg"
   },
   {
+   "source": "Miniscape",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCiuq6TBnNhRitGWAtIE8rHQ",
+   "title": "Sisters of Battle vs Chaos Space Marines Battle Report | Warhammer 40k 2nd Edition",
+   "url": "https://www.youtube.com/watch?v=p0qI4irpc44",
+   "published": "2026-12-17T21:09:40.000Z",
+   "thumb": "https://i1.ytimg.com/vi/p0qI4irpc44/hqdefault.jpg"
+  },
+  {
+   "source": "Tactical Tortoise",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCbxedkkUdwfJOO7a8d9d63w",
+   "title": "Online 40k games are under attack for the DUMBEST reason",
+   "url": "https://www.youtube.com/watch?v=RJNEEK61h6c",
+   "published": "2026-12-17T19:20:14.000Z",
+   "thumb": "https://i3.ytimg.com/vi/RJNEEK61h6c/hqdefault.jpg"
+  },
+  {
    "source": "Hammer the Backlog",
    "type": "blog",
    "sourceUrl": "https://hammerthebacklog.com/",
@@ -175,6 +351,42 @@
    "url": "https://hammerthebacklog.com/2026/12/17/quarter-3-week-1-update-yo-listen-up-heres-the-story/",
    "published": "2026-12-17T19:00:25.000Z",
    "thumb": "https://hammerthebacklog.com/wp-content/uploads/2026/12/20261217_174547.jpg"
+  },
+  {
+   "source": "40k Dirtbags",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCRHIQuId6E4zTSxrhFKJBiw",
+   "title": "Orks vs Blood Angels Perfect 500/500 GT Game 3 | Competitive | Warhammer 40k #40k",
+   "url": "https://www.youtube.com/watch?v=Iw7-1Tz4sak",
+   "published": "2026-12-17T15:00:30.000Z",
+   "thumb": "https://i2.ytimg.com/vi/Iw7-1Tz4sak/hqdefault.jpg"
+  },
+  {
+   "source": "Arbitor Ian",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCHOFy9rDa1Zsvb39hYBBVpA",
+   "title": "NO WOLVES ON FENRIS - Or Are There? | Warhammer 40k Lore",
+   "url": "https://www.youtube.com/watch?v=vQqpz6tx7UY",
+   "published": "2026-12-17T13:53:00.000Z",
+   "thumb": "https://i3.ytimg.com/vi/vQqpz6tx7UY/hqdefault.jpg"
+  },
+  {
+   "source": "Happy Krumping",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCzA0rZ_XEfQost7H2nB2XaQ",
+   "title": "Why YOU Should Be Playing Purge the Foe in the New 40K Meta",
+   "url": "https://www.youtube.com/watch?v=vPnYI4JFKVY",
+   "published": "2026-12-17T12:26:59.000Z",
+   "thumb": "https://i3.ytimg.com/vi/vPnYI4JFKVY/hqdefault.jpg"
+  },
+  {
+   "source": "Tactical Tortoise",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCbxedkkUdwfJOO7a8d9d63w",
+   "title": "Tabletop Simulator 2.0 Update | EVERYTHING You NEED to know for TTS 40k",
+   "url": "https://www.youtube.com/watch?v=HA4bLNe_4JE",
+   "published": "2026-12-16T18:09:30.000Z",
+   "thumb": "https://i1.ytimg.com/vi/HA4bLNe_4JE/hqdefault.jpg"
   },
   {
    "source": "Convert or Die",
@@ -186,6 +398,15 @@
    "thumb": "https://convertordie.wordpress.com/wp-content/uploads/2026/12/turnip28-fodder-wudugast.jpg"
   },
   {
+   "source": "Tactical Tortoise",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCbxedkkUdwfJOO7a8d9d63w",
+   "title": "🔴The INSANE Lists Winning with the new Dataslate! | TacticalTuesday 40k Live Show",
+   "url": "https://www.youtube.com/watch?v=qZLuMv6EnXc",
+   "published": "2026-12-15T19:59:25.000Z",
+   "thumb": "https://i2.ytimg.com/vi/qZLuMv6EnXc/hqdefault.jpg"
+  },
+  {
    "source": "Chapter Master Valrak",
    "type": "youtube",
    "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
@@ -195,6 +416,15 @@
    "thumb": "https://i3.ytimg.com/vi/bUPcmIyaFuk/hqdefault.jpg"
   },
   {
+   "source": "40k Dirtbags",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCRHIQuId6E4zTSxrhFKJBiw",
+   "title": "Orks 500/500 GT Win! Game 2 vs World Eaters Battle Report | Competitive | Warhammer 40k #40k",
+   "url": "https://www.youtube.com/watch?v=UyhfHFTr5ms",
+   "published": "2026-12-15T15:00:18.000Z",
+   "thumb": "https://i2.ytimg.com/vi/UyhfHFTr5ms/hqdefault.jpg"
+  },
+  {
    "source": "Chapter Master Valrak",
    "type": "youtube",
    "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
@@ -202,6 +432,78 @@
    "url": "https://www.youtube.com/watch?v=H5RMgf_QpLQ",
    "published": "2026-12-15T09:24:48.000Z",
    "thumb": "https://i1.ytimg.com/vi/H5RMgf_QpLQ/hqdefault.jpg"
+  },
+  {
+   "source": "Da Red Wunz Go Fasta",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCY1lZ_4Q8FOEq5APVr4KbtA",
+   "title": "Monday Night WAAAAGH!! Grotmas is a bust, K47 rules are free, and new 40K reveals?",
+   "url": "https://www.youtube.com/watch?v=8Fs5K0Rvk5o",
+   "published": "2026-12-15T05:47:15.000Z",
+   "thumb": "https://i1.ytimg.com/vi/8Fs5K0Rvk5o/hqdefault.jpg"
+  },
+  {
+   "source": "Tactical Tortoise",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCbxedkkUdwfJOO7a8d9d63w",
+   "title": "What's Winning in the new 40k Dataslate!? | The BEST Armies in Warhammer 40k 12.14 Ed.",
+   "url": "https://www.youtube.com/watch?v=nd1QOeyr1Gk",
+   "published": "2026-12-14T09:40:36.000Z",
+   "thumb": "https://i3.ytimg.com/vi/nd1QOeyr1Gk/hqdefault.jpg"
+  },
+  {
+   "source": "Tactical Tortoise",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCbxedkkUdwfJOO7a8d9d63w",
+   "title": "🔴NEW DATASLATE! | Twin Dragons Championship Cup | Day 2 | Live Warhammer 40k Tournament Coverage",
+   "url": "https://www.youtube.com/watch?v=8z4TGzH9czA",
+   "published": "2026-12-13T23:32:53.000Z",
+   "thumb": "https://i1.ytimg.com/vi/8z4TGzH9czA/hqdefault.jpg"
+  },
+  {
+   "source": "40k Dirtbags",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCRHIQuId6E4zTSxrhFKJBiw",
+   "title": "Orks vs Aeldari Perfect 500/500 GT Game 1 | Competitive | Warhammer 40k",
+   "url": "https://www.youtube.com/watch?v=N0cq1js5Gq8",
+   "published": "2026-12-13T15:00:29.000Z",
+   "thumb": "https://i3.ytimg.com/vi/N0cq1js5Gq8/hqdefault.jpg"
+  },
+  {
+   "source": "Tactical Tortoise",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCbxedkkUdwfJOO7a8d9d63w",
+   "title": "🔴NEW DATASLATE! | Twin Dragons Championship Cup | Day 1 | Live Warhammer 40k Tournament Coverage",
+   "url": "https://www.youtube.com/watch?v=8IFqaTY9JSM",
+   "published": "2026-12-13T02:15:38.000Z",
+   "thumb": "https://i1.ytimg.com/vi/8IFqaTY9JSM/hqdefault.jpg"
+  },
+  {
+   "source": "WAAAGH Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC80VX21hQz_R1CwnUzLicxw",
+   "title": "Who Won the Dakkarig Paint Competition?",
+   "url": "https://www.youtube.com/watch?v=X9Ayo7SvenM",
+   "published": "2026-12-12T15:41:47.000Z",
+   "thumb": "https://i1.ytimg.com/vi/X9Ayo7SvenM/hqdefault.jpg"
+  },
+  {
+   "source": "Happy Krumping",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCzA0rZ_XEfQost7H2nB2XaQ",
+   "title": "40K on the Spectrum LIVE! The Good, the Bad & the New Meta ft. The Glacial Geek",
+   "url": "https://www.youtube.com/watch?v=ozYrN1jBEAE",
+   "published": "2026-12-12T08:25:39.000Z",
+   "thumb": "https://i4.ytimg.com/vi/ozYrN1jBEAE/hqdefault.jpg"
+  },
+  {
+   "source": "40k Dirtbags",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCRHIQuId6E4zTSxrhFKJBiw",
+   "title": "Orks Perfect 500/500 GT Win List Review! | Competitive | Warhammer 40k #40k",
+   "url": "https://www.youtube.com/watch?v=SQ3xWtgC8no",
+   "published": "2026-12-11T15:00:29.000Z",
+   "thumb": "https://i4.ytimg.com/vi/SQ3xWtgC8no/hqdefault.jpg"
   },
   {
    "source": "Convert or Die",
@@ -220,6 +522,24 @@
    "url": "https://hammerthebacklog.com/2026/12/10/quarter-2-week-13-update-its-all-over-bat-the-vomiting/",
    "published": "2026-12-10T20:25:47.000Z",
    "thumb": "https://hammerthebacklog.com/wp-content/uploads/2026/12/20261210_1635141.jpg"
+  },
+  {
+   "source": "Arbitor Ian",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCHOFy9rDa1Zsvb39hYBBVpA",
+   "title": "What is WARHAMMER's Target Market?",
+   "url": "https://www.youtube.com/watch?v=jUiFtl7lswQ",
+   "published": "2026-12-10T15:22:05.000Z",
+   "thumb": "https://i3.ytimg.com/vi/jUiFtl7lswQ/hqdefault.jpg"
+  },
+  {
+   "source": "WAAAGH Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC80VX21hQz_R1CwnUzLicxw",
+   "title": "Orks Might Be the Real Winners",
+   "url": "https://www.youtube.com/watch?v=dLBQVBQGO2o",
+   "published": "2026-12-10T15:05:45.000Z",
+   "thumb": "https://i1.ytimg.com/vi/dLBQVBQGO2o/hqdefault.jpg"
   }
  ]
 }
