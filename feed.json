@@ -1,93 +1,83 @@
 {
- "generatedAt": "2026-12-25T06:05:27.582Z",
+ "generatedAt": "2026-12-25T13:49:08.922Z",
  "windowDays": 14,
  "sources": [
   {
    "name": "Da Red Wunz Go Fasta",
    "type": "youtube",
    "ok": true,
-   "stale": true,
-   "count": 2,
-   "error": "kept last known items - HTTP 503"
+   "count": 3,
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY1lZ_4Q8FOEq5APVr4KbtA"
   },
   {
    "name": "Miniscape",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 2,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiuq6TBnNhRitGWAtIE8rHQ"
   },
   {
    "name": "Ork Mischief",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 1,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7PamnPqYB-uKx393YVmI-Q"
   },
   {
    "name": "WAAAGH Tactics",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 2,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC80VX21hQz_R1CwnUzLicxw"
   },
   {
    "name": "Auspex Tactics",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 8,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6Gco9PWxmJmJ5CqfbChuiQ"
   },
   {
    "name": "Happy Krumping",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 4,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzA0rZ_XEfQost7H2nB2XaQ"
   },
   {
    "name": "40k Dirtbags",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 6,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRHIQuId6E4zTSxrhFKJBiw"
   },
   {
    "name": "Leutin09",
    "type": "youtube",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8RfCCzWsMgNspTI-GTFenQ"
   },
   {
    "name": "Arbitor Ian",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 2,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHOFy9rDa1Zsvb39hYBBVpA"
   },
   {
    "name": "Chapter Master Valrak",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 8,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrCHY6wVw5D7hMsM-LPBr1w"
   },
   {
    "name": "Tactical Tortoise",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 7,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbxedkkUdwfJOO7a8d9d63w"
   },
   {
    "name": "Cadian Shock",
@@ -107,7 +97,7 @@
    "name": "Convert or Die",
    "type": "blog",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "feed": "https://convertordie.wordpress.com/feed/"
   },
   {
@@ -119,6 +109,24 @@
   }
  ],
  "items": [
+  {
+   "source": "Chapter Master Valrak",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
+   "title": "THEY FINALLY ANNOUNCHED IT! HOLY EMPEROR! Christmas day Reveal!",
+   "url": "https://www.youtube.com/watch?v=9LdYh8wy35k",
+   "published": "2026-12-25T13:01:46.000Z",
+   "thumb": "https://i2.ytimg.com/vi/9LdYh8wy35k/hqdefault.jpg"
+  },
+  {
+   "source": "Da Red Wunz Go Fasta",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCY1lZ_4Q8FOEq5APVr4KbtA",
+   "title": "Merry Squigmas! Let's build and paint Da Red Gobbo's Squigmobile for 2026.",
+   "url": "https://www.youtube.com/watch?v=MkYdDzyK2jU",
+   "published": "2026-12-25T08:00:25.000Z",
+   "thumb": "https://i2.ytimg.com/vi/MkYdDzyK2jU/hqdefault.jpg"
+  },
   {
    "source": "Chapter Master Valrak",
    "type": "youtube",
@@ -453,15 +461,6 @@
    "thumb": "https://i2.ytimg.com/vi/qZLuMv6EnXc/hqdefault.jpg"
   },
   {
-   "source": "Chapter Master Valrak",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
-   "title": "NEW ELDAR Total War 40K Footage! THIS LOOKS GOOD!",
-   "url": "https://www.youtube.com/watch?v=bUPcmIyaFuk",
-   "published": "2026-12-15T17:48:57.000Z",
-   "thumb": "https://i3.ytimg.com/vi/bUPcmIyaFuk/hqdefault.jpg"
-  },
-  {
    "source": "40k Dirtbags",
    "type": "youtube",
    "sourceUrl": "https://www.youtube.com/channel/UCRHIQuId6E4zTSxrhFKJBiw",
@@ -541,15 +540,6 @@
    "url": "https://www.youtube.com/watch?v=SQ3xWtgC8no",
    "published": "2026-12-11T15:00:29.000Z",
    "thumb": "https://i4.ytimg.com/vi/SQ3xWtgC8no/hqdefault.jpg"
-  },
-  {
-   "source": "Convert or Die",
-   "type": "blog",
-   "sourceUrl": "https://convertordie.wordpress.com/",
-   "title": "Turnip Surprise",
-   "url": "https://convertordie.wordpress.com/2026/12/11/turnip-surprise/",
-   "published": "2026-12-11T12:03:21.000Z",
-   "thumb": "https://convertordie.wordpress.com/wp-content/uploads/2026/11/turnip-28-soldier-wudugast-1.jpg"
   }
  ]
 }
