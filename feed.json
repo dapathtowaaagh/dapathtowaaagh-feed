@@ -1,83 +1,93 @@
 {
- "generatedAt": "2026-12-24T22:56:24.828Z",
+ "generatedAt": "2026-12-25T06:05:27.582Z",
  "windowDays": 14,
  "sources": [
   {
    "name": "Da Red Wunz Go Fasta",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 2,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY1lZ_4Q8FOEq5APVr4KbtA"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Miniscape",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 2,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiuq6TBnNhRitGWAtIE8rHQ"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Ork Mischief",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 1,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7PamnPqYB-uKx393YVmI-Q"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "WAAAGH Tactics",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 2,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC80VX21hQz_R1CwnUzLicxw"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Auspex Tactics",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 8,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6Gco9PWxmJmJ5CqfbChuiQ"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Happy Krumping",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 4,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzA0rZ_XEfQost7H2nB2XaQ"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "40k Dirtbags",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 6,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRHIQuId6E4zTSxrhFKJBiw"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Leutin09",
    "type": "youtube",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8RfCCzWsMgNspTI-GTFenQ"
+   "error": "HTTP 503"
   },
   {
    "name": "Arbitor Ian",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 2,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHOFy9rDa1Zsvb39hYBBVpA"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Chapter Master Valrak",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 8,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrCHY6wVw5D7hMsM-LPBr1w"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Tactical Tortoise",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 7,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbxedkkUdwfJOO7a8d9d63w"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Cadian Shock",
