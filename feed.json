@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:49:08.922Z",
+ "generatedAt": "2026-12-25T22:56:37.950Z",
  "windowDays": 14,
  "sources": [
   {
@@ -48,7 +48,7 @@
    "name": "40k Dirtbags",
    "type": "youtube",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRHIQuId6E4zTSxrhFKJBiw"
   },
   {
@@ -109,6 +109,15 @@
   }
  ],
  "items": [
+  {
+   "source": "Auspex Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
+   "title": "The Plastic WARHOUND TITAN Revealed! Warhammer's Biggest Plastic Kit for Christmas Day",
+   "url": "https://www.youtube.com/watch?v=q7Ca_TQpQnQ",
+   "published": "2026-12-25T13:43:59.000Z",
+   "thumb": "https://i2.ytimg.com/vi/q7Ca_TQpQnQ/hqdefault.jpg"
+  },
   {
    "source": "Chapter Master Valrak",
    "type": "youtube",
@@ -335,15 +344,6 @@
    "thumb": "https://i2.ytimg.com/vi/ef8AxwL2gCk/hqdefault.jpg"
   },
   {
-   "source": "Auspex Tactics",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
-   "title": "Astartes 2 Released - What Happened?",
-   "url": "https://www.youtube.com/watch?v=WQ6Sq4BcsWM",
-   "published": "2026-12-19T09:00:38.000Z",
-   "thumb": "https://i4.ytimg.com/vi/WQ6Sq4BcsWM/hqdefault.jpg"
-  },
-  {
    "source": "Convert or Die",
    "type": "blog",
    "sourceUrl": "https://convertordie.wordpress.com/",
@@ -531,15 +531,6 @@
    "url": "https://www.youtube.com/watch?v=ozYrN1jBEAE",
    "published": "2026-12-12T08:25:39.000Z",
    "thumb": "https://i4.ytimg.com/vi/ozYrN1jBEAE/hqdefault.jpg"
-  },
-  {
-   "source": "40k Dirtbags",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UCRHIQuId6E4zTSxrhFKJBiw",
-   "title": "Orks Perfect 500/500 GT Win List Review! | Competitive | Warhammer 40k #40k",
-   "url": "https://www.youtube.com/watch?v=SQ3xWtgC8no",
-   "published": "2026-12-11T15:00:29.000Z",
-   "thumb": "https://i4.ytimg.com/vi/SQ3xWtgC8no/hqdefault.jpg"
   }
  ]
 }
