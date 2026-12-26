@@ -1,13 +1,14 @@
 {
- "generatedAt": "2026-12-25T22:56:37.950Z",
+ "generatedAt": "2026-12-26T05:56:36.695Z",
  "windowDays": 14,
  "sources": [
   {
    "name": "Da Red Wunz Go Fasta",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 3,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY1lZ_4Q8FOEq5APVr4KbtA"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Miniscape",
@@ -27,8 +28,9 @@
    "name": "WAAAGH Tactics",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 2,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC80VX21hQz_R1CwnUzLicxw"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Auspex Tactics",
@@ -48,8 +50,9 @@
    "name": "40k Dirtbags",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 5,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRHIQuId6E4zTSxrhFKJBiw"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Leutin09",
@@ -62,8 +65,9 @@
    "name": "Arbitor Ian",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 2,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHOFy9rDa1Zsvb39hYBBVpA"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Chapter Master Valrak",
