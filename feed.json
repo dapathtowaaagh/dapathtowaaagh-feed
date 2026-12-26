@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:05:36.584Z",
+ "generatedAt": "2026-12-26T21:51:11.053Z",
  "windowDays": 14,
  "sources": [
   {
@@ -27,7 +27,7 @@
    "name": "WAAAGH Tactics",
    "type": "youtube",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC80VX21hQz_R1CwnUzLicxw"
   },
   {
@@ -513,15 +513,6 @@
    "url": "https://www.youtube.com/watch?v=8IFqaTY9JSM",
    "published": "2026-12-13T02:15:38.000Z",
    "thumb": "https://i1.ytimg.com/vi/8IFqaTY9JSM/hqdefault.jpg"
-  },
-  {
-   "source": "WAAAGH Tactics",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UC80VX21hQz_R1CwnUzLicxw",
-   "title": "Who Won the Dakkarig Paint Competition?",
-   "url": "https://www.youtube.com/watch?v=X9Ayo7SvenM",
-   "published": "2026-12-12T15:41:47.000Z",
-   "thumb": "https://i1.ytimg.com/vi/X9Ayo7SvenM/hqdefault.jpg"
   }
  ]
 }
