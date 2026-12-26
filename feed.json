@@ -1,14 +1,13 @@
 {
- "generatedAt": "2026-12-26T05:56:36.695Z",
+ "generatedAt": "2026-12-26T13:05:36.584Z",
  "windowDays": 14,
  "sources": [
   {
    "name": "Da Red Wunz Go Fasta",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 3,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY1lZ_4Q8FOEq5APVr4KbtA"
   },
   {
    "name": "Miniscape",
@@ -28,9 +27,8 @@
    "name": "WAAAGH Tactics",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 2,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC80VX21hQz_R1CwnUzLicxw"
   },
   {
    "name": "Auspex Tactics",
@@ -43,16 +41,15 @@
    "name": "Happy Krumping",
    "type": "youtube",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzA0rZ_XEfQost7H2nB2XaQ"
   },
   {
    "name": "40k Dirtbags",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 5,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRHIQuId6E4zTSxrhFKJBiw"
   },
   {
    "name": "Leutin09",
@@ -65,9 +62,8 @@
    "name": "Arbitor Ian",
    "type": "youtube",
    "ok": true,
-   "stale": true,
    "count": 2,
-   "error": "kept last known items - HTTP 503"
+   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHOFy9rDa1Zsvb39hYBBVpA"
   },
   {
    "name": "Chapter Master Valrak",
@@ -113,6 +109,15 @@
   }
  ],
  "items": [
+  {
+   "source": "Auspex Tactics",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
+   "title": "Ten STRONG Tyranids Army Lists - What's Winning for Nids Right Now?",
+   "url": "https://www.youtube.com/watch?v=LB2iHEx0dfU",
+   "published": "2026-12-26T10:13:40.000Z",
+   "thumb": "https://i1.ytimg.com/vi/LB2iHEx0dfU/hqdefault.jpg"
+  },
   {
    "source": "Auspex Tactics",
    "type": "youtube",
@@ -321,15 +326,6 @@
    "thumb": "https://i3.ytimg.com/vi/vsM7y9j5YhU/hqdefault.jpg"
   },
   {
-   "source": "Auspex Tactics",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UC6Gco9PWxmJmJ5CqfbChuiQ",
-   "title": "WORST and BEST Miniatures of 2026 - 40K Miniatures Ranked by Your Vote!",
-   "url": "https://www.youtube.com/watch?v=1ZDR_WdtXFA",
-   "published": "2026-12-20T04:00:37.000Z",
-   "thumb": "https://i2.ytimg.com/vi/1ZDR_WdtXFA/hqdefault.jpg"
-  },
-  {
    "source": "WAAAGH Tactics",
    "type": "youtube",
    "sourceUrl": "https://www.youtube.com/channel/UC80VX21hQz_R1CwnUzLicxw",
@@ -526,15 +522,6 @@
    "url": "https://www.youtube.com/watch?v=X9Ayo7SvenM",
    "published": "2026-12-12T15:41:47.000Z",
    "thumb": "https://i1.ytimg.com/vi/X9Ayo7SvenM/hqdefault.jpg"
-  },
-  {
-   "source": "Happy Krumping",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UCzA0rZ_XEfQost7H2nB2XaQ",
-   "title": "40K on the Spectrum LIVE! The Good, the Bad & the New Meta ft. The Glacial Geek",
-   "url": "https://www.youtube.com/watch?v=ozYrN1jBEAE",
-   "published": "2026-12-12T08:25:39.000Z",
-   "thumb": "https://i4.ytimg.com/vi/ozYrN1jBEAE/hqdefault.jpg"
   }
  ]
 }
