@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:19:07.710Z",
+ "generatedAt": "2026-12-27T22:17:35.489Z",
  "windowDays": 14,
  "sources": [
   {
@@ -48,7 +48,7 @@
    "name": "40k Dirtbags",
    "type": "youtube",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRHIQuId6E4zTSxrhFKJBiw"
   },
   {
@@ -221,6 +221,15 @@
    "source": "Chapter Master Valrak",
    "type": "youtube",
    "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
+   "title": "NEW PRE-ORDERS ANNOUNCHED! Small Teaser Incoming?",
+   "url": "https://www.youtube.com/watch?v=YvybC3mKdyg",
+   "published": "2026-12-24T00:07:40.000Z",
+   "thumb": "https://i2.ytimg.com/vi/YvybC3mKdyg/hqdefault.jpg"
+  },
+  {
+   "source": "Chapter Master Valrak",
+   "type": "youtube",
+   "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
    "title": "NEW Space Hulk?! NEW Space Wolves?! Christmas Day Reveal Theories!",
    "url": "https://www.youtube.com/watch?v=UHFgzGRrJ4M",
    "published": "2026-12-23T15:26:45.000Z",
@@ -371,15 +380,6 @@
    "thumb": "https://i3.ytimg.com/vi/zbz3LXR6nz8/hqdefault.jpg"
   },
   {
-   "source": "Chapter Master Valrak",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UCrCHY6wVw5D7hMsM-LPBr1w",
-   "title": "NEW IMPERIALIS LEAKS! GW doing LOOTBOXES! Astartes 2 'Complaints'",
-   "url": "https://www.youtube.com/watch?v=wHRNH_aYgZU",
-   "published": "2026-12-18T01:06:46.000Z",
-   "thumb": "https://i4.ytimg.com/vi/wHRNH_aYgZU/hqdefault.jpg"
-  },
-  {
    "source": "Miniscape",
    "type": "youtube",
    "sourceUrl": "https://www.youtube.com/channel/UCiuq6TBnNhRitGWAtIE8rHQ",
@@ -495,15 +495,6 @@
    "url": "https://www.youtube.com/watch?v=8z4TGzH9czA",
    "published": "2026-12-13T23:32:53.000Z",
    "thumb": "https://i1.ytimg.com/vi/8z4TGzH9czA/hqdefault.jpg"
-  },
-  {
-   "source": "40k Dirtbags",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UCRHIQuId6E4zTSxrhFKJBiw",
-   "title": "Orks vs Aeldari Perfect 500/500 GT Game 1 | Competitive | Warhammer 40k",
-   "url": "https://www.youtube.com/watch?v=N0cq1js5Gq8",
-   "published": "2026-12-13T15:00:29.000Z",
-   "thumb": "https://i3.ytimg.com/vi/N0cq1js5Gq8/hqdefault.jpg"
   }
  ]
 }
