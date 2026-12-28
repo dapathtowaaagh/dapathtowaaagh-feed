@@ -1,83 +1,93 @@
 {
- "generatedAt": "2026-12-27T22:17:35.489Z",
+ "generatedAt": "2026-12-28T06:40:43.808Z",
  "windowDays": 14,
  "sources": [
   {
    "name": "Da Red Wunz Go Fasta",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 3,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY1lZ_4Q8FOEq5APVr4KbtA"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Miniscape",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 2,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiuq6TBnNhRitGWAtIE8rHQ"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Ork Mischief",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 1,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7PamnPqYB-uKx393YVmI-Q"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "WAAAGH Tactics",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 1,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC80VX21hQz_R1CwnUzLicxw"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Auspex Tactics",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 8,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6Gco9PWxmJmJ5CqfbChuiQ"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Happy Krumping",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 3,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzA0rZ_XEfQost7H2nB2XaQ"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "40k Dirtbags",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 4,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRHIQuId6E4zTSxrhFKJBiw"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Leutin09",
    "type": "youtube",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8RfCCzWsMgNspTI-GTFenQ"
+   "error": "HTTP 503"
   },
   {
    "name": "Arbitor Ian",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 2,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHOFy9rDa1Zsvb39hYBBVpA"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Chapter Master Valrak",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 8,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrCHY6wVw5D7hMsM-LPBr1w"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Tactical Tortoise",
    "type": "youtube",
    "ok": true,
-   "count": 6,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbxedkkUdwfJOO7a8d9d63w"
+   "stale": true,
+   "count": 5,
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Cadian Shock",
@@ -90,7 +100,7 @@
    "name": "Imperial Rebel Ork",
    "type": "blog",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "feed": "https://imperialrebelork.wordpress.com/feed/"
   },
   {
@@ -109,6 +119,15 @@
   }
  ],
  "items": [
+  {
+   "source": "Imperial Rebel Ork",
+   "type": "blog",
+   "sourceUrl": "https://imperialrebelork.wordpress.com/page/2/",
+   "title": "Hobby Goals for 2027",
+   "url": "https://imperialrebelork.wordpress.com/2026/12/28/hobby-goals-for-2027/",
+   "published": "2026-12-28T04:54:11.000Z",
+   "thumb": "https://2.gravatar.com/avatar/51118773a265e2d345f83065d26802170657f844079f77934309a51c9fb06cf2?s=96&d=identicon&r=G"
+  },
   {
    "source": "Auspex Tactics",
    "type": "youtube",
@@ -486,15 +505,6 @@
    "url": "https://www.youtube.com/watch?v=nd1QOeyr1Gk",
    "published": "2026-12-14T09:40:36.000Z",
    "thumb": "https://i3.ytimg.com/vi/nd1QOeyr1Gk/hqdefault.jpg"
-  },
-  {
-   "source": "Tactical Tortoise",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UCbxedkkUdwfJOO7a8d9d63w",
-   "title": "🔴NEW DATASLATE! | Twin Dragons Championship Cup | Day 2 | Live Warhammer 40k Tournament Coverage",
-   "url": "https://www.youtube.com/watch?v=8z4TGzH9czA",
-   "published": "2026-12-13T23:32:53.000Z",
-   "thumb": "https://i1.ytimg.com/vi/8z4TGzH9czA/hqdefault.jpg"
   }
  ]
 }
