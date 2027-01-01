@@ -1,83 +1,93 @@
 {
- "generatedAt": "2026-12-31T19:52:24.690Z",
+ "generatedAt": "2027-01-01T07:01:18.881Z",
  "windowDays": 14,
  "sources": [
   {
    "name": "Da Red Wunz Go Fasta",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 4,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY1lZ_4Q8FOEq5APVr4KbtA"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Miniscape",
    "type": "youtube",
    "ok": true,
-   "count": 3,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiuq6TBnNhRitGWAtIE8rHQ"
+   "stale": true,
+   "count": 2,
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Ork Mischief",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 1,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7PamnPqYB-uKx393YVmI-Q"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "WAAAGH Tactics",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 1,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC80VX21hQz_R1CwnUzLicxw"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Auspex Tactics",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 8,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6Gco9PWxmJmJ5CqfbChuiQ"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Happy Krumping",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 4,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzA0rZ_XEfQost7H2nB2XaQ"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "40k Dirtbags",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 3,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRHIQuId6E4zTSxrhFKJBiw"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Leutin09",
    "type": "youtube",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8RfCCzWsMgNspTI-GTFenQ"
+   "error": "HTTP 503"
   },
   {
    "name": "Arbitor Ian",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 2,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHOFy9rDa1Zsvb39hYBBVpA"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Chapter Master Valrak",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 8,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrCHY6wVw5D7hMsM-LPBr1w"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Tactical Tortoise",
    "type": "youtube",
    "ok": true,
+   "stale": true,
    "count": 2,
-   "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbxedkkUdwfJOO7a8d9d63w"
+   "error": "kept last known items - HTTP 503"
   },
   {
    "name": "Cadian Shock",
@@ -104,11 +114,20 @@
    "name": "Hammer the Backlog",
    "type": "blog",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "feed": "https://hammerthebacklog.com/feed/"
   }
  ],
  "items": [
+  {
+   "source": "Hammer the Backlog",
+   "type": "blog",
+   "sourceUrl": "https://hammerthebacklog.com/",
+   "title": "Quarter 3 Week 3 Update: No Year’s Resolutions",
+   "url": "https://hammerthebacklog.com/2026/12/31/quarter-3-week-3-update-no-years-resolutions/",
+   "published": "2026-12-31T20:14:25.000Z",
+   "thumb": "https://hammerthebacklog.com/wp-content/uploads/2026/12/20261231_1149061.jpg"
+  },
   {
    "source": "Auspex Tactics",
    "type": "youtube",
@@ -486,15 +505,6 @@
    "url": "https://convertordie.wordpress.com/2026/12/19/the-aunts-ascendant-wip/",
    "published": "2026-12-19T08:28:00.000Z",
    "thumb": "https://convertordie.wordpress.com/wp-content/uploads/2026/12/turnip28-aunts-ascendant-wudugast-1.jpg"
-  },
-  {
-   "source": "Miniscape",
-   "type": "youtube",
-   "sourceUrl": "https://www.youtube.com/channel/UCiuq6TBnNhRitGWAtIE8rHQ",
-   "title": "Sisters of Battle vs Chaos Space Marines Battle Report | Warhammer 40k 2nd Edition",
-   "url": "https://www.youtube.com/watch?v=p0qI4irpc44",
-   "published": "2026-12-17T21:09:40.000Z",
-   "thumb": "https://i1.ytimg.com/vi/p0qI4irpc44/hqdefault.jpg"
   }
  ]
 }
